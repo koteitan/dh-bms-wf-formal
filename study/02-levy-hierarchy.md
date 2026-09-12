@@ -270,13 +270,13 @@ $`\Delta_0`$ 論理式自身も $`\Sigma_1`$ かつ $`\Pi_1`$ である。
 **定理.** $`M`$ を推移的な集合、$`\bar a`$ を $`M`$ の元からなる割り当てとする。
 
 ```math
-\varphi \in \Sigma_1 \ \Longrightarrow\
-\bigl[\ (M,\in) \models \varphi[\bar a] \ \Longrightarrow\ \varphi[\bar a]\ \bigr]
+\varphi \in \Sigma_1 \ \Longrightarrow
+\ \bigl[\ (M,\in) \models \varphi[\bar a] \ \Longrightarrow\ \varphi[\bar a]\ \bigr]
 ```
 
 ```math
-\psi \in \Pi_1 \ \Longrightarrow\
-\bigl[\ \psi[\bar a] \ \Longrightarrow\ (M,\in) \models \psi[\bar a]\ \bigr]
+\psi \in \Pi_1 \ \Longrightarrow
+\ \bigl[\ \psi[\bar a] \ \Longrightarrow\ (M,\in) \models \psi[\bar a]\ \bigr]
 ```
 
 前者を **上向き絶対**、後者を **下向き絶対** と呼ぶ。

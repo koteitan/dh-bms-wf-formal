@@ -75,7 +75,7 @@ following. $`\mathrm{TV}_q(M)`$ is the one from 4.2 of the truth-predicate note.
 
 ```math
 \mathrm{St}_k(\xi) \ :\iff\ \forall M\, \forall c\ \bigl(\mathrm{LCode}(\xi,M,c) \to \mathrm{TV}_{k+2}(M)\bigr)
-\tag{15.2}
+\qquad (15.2)
 ```
 
 **How to read it.** It is the predicate saying "$`\xi \lhd_k`$ the universe we are in", stated inside the
@@ -90,7 +90,7 @@ universe we are in. The second argument is "myself", so one argument suffices.
 **Lemma 15.3 (correctness).** If $`\xi \lt \theta`$ are both admissible then
 
 ```math
-L_\theta \models \mathrm{St}_k(\xi) \quad\iff\quad \xi \lhd_k \theta . \tag{15.3}
+L_\theta \models \mathrm{St}_k(\xi) \quad\iff\quad \xi \lhd_k \theta . \qquad (15.3)
 ```
 
 By Corollary 10.6 there is a correct code for $`L_\xi`$ inside $`L_\theta`$, and the set represented by
@@ -108,10 +108,10 @@ the following. $`\mathrm{Ord}(\xi)`$ is the $`\Delta_0`$ predicate "$`\xi`$ is a
 (Levy hierarchy note 2.2).
 
 ```math
-\mathrm{Rel}_k(\xi,\eta) \ :\iff\
-\mathrm{Ord}(\xi) \wedge \mathrm{Ord}(\eta) \wedge \xi \lt \eta
+\mathrm{Rel}_k(\xi,\eta) \ :\iff
+\ \mathrm{Ord}(\xi) \wedge \mathrm{Ord}(\eta) \wedge \xi \lt \eta
 \wedge \exists M\, \exists c\ \bigl(\mathrm{LCode}(\eta,M,c) \wedge \mathrm{St}_k(\xi)^M\bigr)
-\tag{15.4}
+\qquad (15.4)
 ```
 
 **How to read it.** It is the two-argument version of $`\mathrm{St}_k`$, with "myself" replaced by
@@ -224,7 +224,7 @@ finite parameter sequences; at countable limit stages it is a union of countably
 There exist admissible ordinals $`\Lambda, \Theta`$ with
 
 ```math
-\omega \lt \Lambda \lt \Theta, \qquad L_\Lambda \prec L_\Theta . \tag{16.1}
+\omega \lt \Lambda \lt \Theta, \qquad L_\Lambda \prec L_\Theta . \qquad (16.1)
 ```
 
 **Sketch of the proof.** Put $`\Theta = \omega_1^V`$.
@@ -268,7 +268,7 @@ $`L_\Lambda \prec L_\Theta`$ has no restriction on the number of alternations, s
 $`k \in \mathbb{N}`$
 
 ```math
-\Lambda \lhd_k \Theta . \tag{16.2}
+\Lambda \lhd_k \Theta . \qquad (16.2)
 ```
 
 This is the starting point for the stable labels (Lemma 20.1).
@@ -293,16 +293,16 @@ Y' = \{y'_0 \lt \cdots \lt y'_{s-1}\} \subseteq \alpha
 satisfying all of the following (17.1)–(17.4).
 
 ```math
-\max(X \cup \{\omega\}) \lt y'_0 \tag{17.1}
+\max(X \cup \{\omega\}) \lt y'_0 \qquad (17.1)
 ```
 ```math
-\forall x \in X\ \forall i \lt s\ \forall k \lt r\ \bigl(x \lhd_k y_i \Longrightarrow x \lhd_k y'_i\bigr) \tag{17.2}
+\forall x \in X\ \forall i \lt s\ \forall k \lt r\ \bigl(x \lhd_k y_i \Longrightarrow x \lhd_k y'_i\bigr) \qquad (17.2)
 ```
 ```math
-\forall i \lt s\ \forall j \lt s\ \forall k \lt r\ \bigl(y_i \lhd_k y_j \Longrightarrow y'_i \lhd_k y'_j\bigr) \tag{17.3}
+\forall i \lt s\ \forall j \lt s\ \forall k \lt r\ \bigl(y_i \lhd_k y_j \Longrightarrow y'_i \lhd_k y'_j\bigr) \qquad (17.3)
 ```
 ```math
-\forall i \lt s\ \forall m \lt n\ \bigl(y_i \lhd_m \beta \Longrightarrow y'_i \lhd_m \alpha\bigr) \tag{17.4}
+\forall i \lt s\ \forall m \lt n\ \bigl(y_i \lhd_m \beta \Longrightarrow y'_i \lhd_m \alpha\bigr) \qquad (17.4)
 ```
 
 **How to read it.** Finitely many admissible ordinals $`Y`$ lying in $`[\alpha, \beta)`$ can be pushed
@@ -323,7 +323,7 @@ $`u_0, \dots, u_{s-1}`$.
 Let $`\Phi(\vec u)`$ be the finite conjunction of these. As in 3.3 of the alternating-block note,
 
 ```math
-\exists u_0 \cdots \exists u_{s-1}\ \Phi(\vec u) \ \in\ \hat\Sigma_{n+2} . \tag{17.5}
+\exists u_0 \cdots \exists u_{s-1}\ \Phi(\vec u) \ \in\ \hat\Sigma_{n+2} . \qquad (17.5)
 ```
 
 In $`L_\beta`$, $`u_i = y_i`$ are witnesses. By Lemmas 11.2, 15.3 and 15.5, $`L_\beta`$ recognizes the four

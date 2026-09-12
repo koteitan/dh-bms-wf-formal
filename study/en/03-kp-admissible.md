@@ -238,8 +238,8 @@ Combining 6.1 and 6.2,
 ```math
 \theta \text{ is admissible}
 \quad\iff\quad
-\omega \lt \theta \ \wedge\ \theta \text{ is a limit ordinal} \ \wedge\
-\Delta_0\text{-Collection holds in } L_\theta
+\omega \lt \theta \ \wedge\ \theta \text{ is a limit ordinal} \ \wedge
+\ \Delta_0\text{-Collection holds in } L_\theta
 ```
 
 **The substantive condition is $`\Delta_0`$-Collection alone.** The formalization takes this right-hand
@@ -322,7 +322,7 @@ natural number via $`\pi`$, so $`s \in \omega`$ and one can write it **boundedly
 
 ```math
 \mathrm{Form}(e) \ :\iff\ \exists s \in \omega\ (s \text{ is a record of how } e \text{ is built})
-\tag{8.2}
+\qquad (8.2)
 ```
 
 Checking the record only looks at the tag and projections of each term, and is bounded by $`s, e, \omega`$.

@@ -232,7 +232,7 @@ $`\delta`$, and $`a`$ is an appropriate assignment, then
 ```math
 W \models \mathrm{Tr}^+_{\Delta_0}(e, a)
 \ \iff\ W \models \mathrm{Tr}^-_{\Delta_0}(e, a)
-\ \iff\ W \models \delta[a] . \tag{13.2}
+\ \iff\ W \models \delta[a] . \qquad (13.2)
 ```
 
 The same equivalences hold in the external universe $`V`$.
@@ -356,7 +356,7 @@ For every $`q \ge 1`$,
 
 ```math
 \mathrm{Tr}_{\hat\Sigma_q} \in \hat\Sigma_q, \qquad
-\mathrm{Tr}_{\hat\Pi_q} \in \hat\Pi_q . \tag{13.5}
+\mathrm{Tr}_{\hat\Pi_q} \in \hat\Pi_q . \qquad (13.5)
 ```
 
 **Sketch of the proof.** For $`q = 1`$, $`\mathrm{BlkUpd}`$ is $`\Delta_0`$ and
@@ -417,10 +417,10 @@ the following finite conjunction.
 
 ```math
 \bigwedge_{1 \le j \le q}
-\forall e \in \omega\ \forall a \in M\
-\bigl(\mathrm{Form}_{\hat\Sigma_j}(e) \wedge \mathrm{Asn}_M(e,a)
+\forall e \in \omega\ \forall a \in M
+\ \bigl(\mathrm{Form}_{\hat\Sigma_j}(e) \wedge \mathrm{Asn}_M(e,a)
 \wedge \mathrm{Tr}_{\hat\Sigma_j}(e,a) \ \to\ \mathrm{Tr}^M_{\hat\Sigma_j}(e,a)\bigr)
-\tag{14.1}
+\qquad (14.1)
 ```
 
 **How to read it.** It collects, for $`j = 1, \dots, q`$, the statement "if a $`\hat\Sigma_j`$ formula
@@ -445,7 +445,7 @@ $`\square`$
 If $`\xi \lt \theta`$ are both admissible then
 
 ```math
-L_\theta \models \mathrm{TV}_q(L_\xi) \quad\iff\quad L_\xi \prec^*_q L_\theta . \tag{14.2}
+L_\theta \models \mathrm{TV}_q(L_\xi) \quad\iff\quad L_\xi \prec^*_q L_\theta . \qquad (14.2)
 ```
 
 **Sketch of the proof.** First, by Theorem 13.6 and the definition of relativization, (14.1) inside
@@ -453,7 +453,7 @@ $`L_\theta`$ means the following. When $`e`$ is a $`\hat\Sigma_j`$ formula and $
 $`L_\xi`$-valued assignment,
 
 ```math
-L_\theta \models \varphi_e[a] \ \Longrightarrow\ L_\xi \models \varphi_e[a] . \tag{14.3}
+L_\theta \models \varphi_e[a] \ \Longrightarrow\ L_\xi \models \varphi_e[a] . \qquad (14.3)
 ```
 
 Assuming $`L_\xi \prec^*_q L_\theta`$, (14.3) is immediate, so we get
@@ -490,7 +490,7 @@ shape.
 
 ```math
 \mathrm{St}_k(\xi) \ :\iff\ \forall M\, \forall c\ \bigl(\mathrm{LCode}(\xi,M,c) \to \mathrm{TV}_{k+2}(M)\bigr)
-\tag{15.2}
+\qquad (15.2)
 ```
 
 By Lemma 9.2 the only $`M`$ for $`\mathrm{LCode}`$ is $`L_\xi`$, so $`\mathrm{St}_k(\xi)`$ is equivalent to

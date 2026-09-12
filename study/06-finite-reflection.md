@@ -75,7 +75,7 @@ $`\mathrm{TV}_q(M)`$ は部分真理述語のノート 4.2 のものである。
 
 ```math
 \mathrm{St}_k(\xi) \ :\iff\ \forall M\, \forall c\ \bigl(\mathrm{LCode}(\xi,M,c) \to \mathrm{TV}_{k+2}(M)\bigr)
-\tag{15.2}
+\qquad (15.2)
 ```
 
 **読み方.** 「$`\xi \lhd_k`$ いま居る宇宙」を、いま居る宇宙の中で言う述語である。
@@ -90,7 +90,7 @@ $`\mathrm{TV}_q(M)`$ は部分真理述語のノート 4.2 のものである。
 **補題 15.3（正しさ）.** $`\xi \lt \theta`$ がともに許容順序数なら
 
 ```math
-L_\theta \models \mathrm{St}_k(\xi) \quad\iff\quad \xi \lhd_k \theta . \tag{15.3}
+L_\theta \models \mathrm{St}_k(\xi) \quad\iff\quad \xi \lhd_k \theta . \qquad (15.3)
 ```
 
 系 10.6 により $`L_\theta`$ の中に $`L_\xi`$ の正しいコードが存在し、どのコードが表す集合も
@@ -107,10 +107,10 @@ $`\mathrm{Ord}(\xi)`$ は「$`\xi`$ は順序数である」という $`\Delta_0
 （レヴィ階層のノート 2.2）。
 
 ```math
-\mathrm{Rel}_k(\xi,\eta) \ :\iff\
-\mathrm{Ord}(\xi) \wedge \mathrm{Ord}(\eta) \wedge \xi \lt \eta
+\mathrm{Rel}_k(\xi,\eta) \ :\iff
+\ \mathrm{Ord}(\xi) \wedge \mathrm{Ord}(\eta) \wedge \xi \lt \eta
 \wedge \exists M\, \exists c\ \bigl(\mathrm{LCode}(\eta,M,c) \wedge \mathrm{St}_k(\xi)^M\bigr)
-\tag{15.4}
+\qquad (15.4)
 ```
 
 **読み方.** $`\mathrm{St}_k`$ の「自分」を $`\eta`$ に取り替えた 2 引数版である。
@@ -219,7 +219,7 @@ $`\gamma`$ に関する超限帰納法による。後続段階では式コード
 次を満たす許容順序数 $`\Lambda, \Theta`$ が存在する。
 
 ```math
-\omega \lt \Lambda \lt \Theta, \qquad L_\Lambda \prec L_\Theta . \tag{16.1}
+\omega \lt \Lambda \lt \Theta, \qquad L_\Lambda \prec L_\Theta . \qquad (16.1)
 ```
 
 **証明の筋.** $`\Theta = \omega_1^V`$ と置く。
@@ -260,7 +260,7 @@ $`\square`$
 $`L_\Lambda \prec L_\Theta`$ には交代数の制限が無いので、全ての $`k \in \mathbb{N}`$ について
 
 ```math
-\Lambda \lhd_k \Theta . \tag{16.2}
+\Lambda \lhd_k \Theta . \qquad (16.2)
 ```
 
 これが安定ラベルの出発点になる（補題 20.1）。
@@ -285,16 +285,16 @@ Y' = \{y'_0 \lt \cdots \lt y'_{s-1}\} \subseteq \alpha
 で次の (17.1)〜(17.4) を全て満たすものが存在する。
 
 ```math
-\max(X \cup \{\omega\}) \lt y'_0 \tag{17.1}
+\max(X \cup \{\omega\}) \lt y'_0 \qquad (17.1)
 ```
 ```math
-\forall x \in X\ \forall i \lt s\ \forall k \lt r\ \bigl(x \lhd_k y_i \Longrightarrow x \lhd_k y'_i\bigr) \tag{17.2}
+\forall x \in X\ \forall i \lt s\ \forall k \lt r\ \bigl(x \lhd_k y_i \Longrightarrow x \lhd_k y'_i\bigr) \qquad (17.2)
 ```
 ```math
-\forall i \lt s\ \forall j \lt s\ \forall k \lt r\ \bigl(y_i \lhd_k y_j \Longrightarrow y'_i \lhd_k y'_j\bigr) \tag{17.3}
+\forall i \lt s\ \forall j \lt s\ \forall k \lt r\ \bigl(y_i \lhd_k y_j \Longrightarrow y'_i \lhd_k y'_j\bigr) \qquad (17.3)
 ```
 ```math
-\forall i \lt s\ \forall m \lt n\ \bigl(y_i \lhd_m \beta \Longrightarrow y'_i \lhd_m \alpha\bigr) \tag{17.4}
+\forall i \lt s\ \forall m \lt n\ \bigl(y_i \lhd_m \beta \Longrightarrow y'_i \lhd_m \alpha\bigr) \qquad (17.4)
 ```
 
 **読み方.** $`[\alpha, \beta)`$ にある有限個の許容順序数 $`Y`$ を $`\alpha`$ 未満へ押し下げても、
@@ -314,7 +314,7 @@ $`L_\beta`$ の中で、変数 $`u_0, \dots, u_{s-1}`$ に次の有限個の条�
 これらの有限連言を $`\Phi(\vec u)`$ とする。交代ブロックのノート 3.3 のとおり
 
 ```math
-\exists u_0 \cdots \exists u_{s-1}\ \Phi(\vec u) \ \in\ \hat\Sigma_{n+2} . \tag{17.5}
+\exists u_0 \cdots \exists u_{s-1}\ \Phi(\vec u) \ \in\ \hat\Sigma_{n+2} . \qquad (17.5)
 ```
 
 $`L_\beta`$ では $`u_i = y_i`$ が証人である。補題 11.2、15.3、15.5 により、

@@ -92,7 +92,7 @@ D_i^{(a)} \prec_k D_j^{(b)} \iff D_i^{(a)} \prec_k D_j^{(b+1)}
 **系 6.12（隣接コピーを横切る祖先）.** $`D_i^{(q)} \prec_k D_j^{(q+1)}`$ なら
 
 ```math
-k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \tag{6.24}
+k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \qquad (6.24)
 ```
 
 ## 1. 安定ラベル（定義 18.1）
@@ -138,7 +138,7 @@ f : \{0, \dots, \ell-1\} \longrightarrow \mathrm{Ord}
 $`A[N]`$ が非空なら安定ラベル $`g`$ を持ち
 
 ```math
-\mathrm{ht}(g) \lt \mathrm{ht}(f) . \tag{19.1}
+\mathrm{ht}(g) \lt \mathrm{ht}(f) . \qquad (19.1)
 ```
 
 すなわち、定義 5.1 の一回の展開は安定ラベルの高さを厳密に下げる。
@@ -162,13 +162,13 @@ $`A[N]`$ が非空なら安定ラベル $`g`$ を持ち
 と置く。$`p \lt p+1 \lt \cdots \lt p+s-1 \lt c`$ と条件 2 から
 
 ```math
-\alpha = y_0 \lt y_1 \lt \cdots \lt y_{s-1} \lt \beta . \tag{19.2}
+\alpha = y_0 \lt y_1 \lt \cdots \lt y_{s-1} \lt \beta . \qquad (19.2)
 ```
 
 また $`p \prec^A_{m_0} c`$ だから条件 3 より
 
 ```math
-\alpha \lhd_{m_0} \beta . \tag{19.3}
+\alpha \lhd_{m_0} \beta . \qquad (19.3)
 ```
 
 これが定理 17.1 の仮定にあたる。
@@ -215,13 +215,13 @@ n = m_0, \qquad (\alpha, \beta, X, Y)
 へ適用できる。その結果、許容順序数 $`y'_0, \dots, y'_{s-1}`$ で
 
 ```math
-y'_0 \lt \cdots \lt y'_{s-1} \lt \alpha \tag{19.4}
+y'_0 \lt \cdots \lt y'_{s-1} \lt \alpha \qquad (19.4)
 ```
 
 かつ
 
 ```math
-\max(X \cup \{\omega\}) \lt y'_0 \tag{19.5}
+\max(X \cup \{\omega\}) \lt y'_0 \qquad (19.5)
 ```
 
 を満たし、さらに (17.2)–(17.4) を満たすものが得られる。$`A_{q+1}`$ 上の関数 $`f_{q+1}`$ を
@@ -289,19 +289,19 @@ $`G`$ のラベルと新しいコピーのラベルは元の $`f`$ と同じな�
 **(f).** $`D_i^{(q)} \prec_k D_j^{(q+1)}`$ とする。系 6.12 から
 
 ```math
-k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \tag{19.10}
+k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \qquad (19.10)
 ```
 
 最初の祖先関係と元の $`f`$ の安定性から
 
 ```math
-y_i \lhd_k \beta . \tag{19.11}
+y_i \lhd_k \beta . \qquad (19.11)
 ```
 
 $`k \lt m_0 = n`$ なので、定理 17.1 の (17.4) を (19.11) へ適用して
 
 ```math
-y'_i \lhd_k \alpha . \tag{19.12}
+y'_i \lhd_k \alpha . \qquad (19.12)
 ```
 
 - $`j = 0`$ なら新対象のラベルは $`y_0 = \alpha`$ であり、(19.12) が必要な関係そのものである

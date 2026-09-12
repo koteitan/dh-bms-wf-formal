@@ -292,13 +292,13 @@ formula is itself both $`\Sigma_1`$ and $`\Pi_1`$.
 **Theorem.** Let $`M`$ be a transitive set and $`\bar a`$ an assignment with values in $`M`$.
 
 ```math
-\varphi \in \Sigma_1 \ \Longrightarrow\
-\bigl[\ (M,\in) \models \varphi[\bar a] \ \Longrightarrow\ \varphi[\bar a]\ \bigr]
+\varphi \in \Sigma_1 \ \Longrightarrow
+\ \bigl[\ (M,\in) \models \varphi[\bar a] \ \Longrightarrow\ \varphi[\bar a]\ \bigr]
 ```
 
 ```math
-\psi \in \Pi_1 \ \Longrightarrow\
-\bigl[\ \psi[\bar a] \ \Longrightarrow\ (M,\in) \models \psi[\bar a]\ \bigr]
+\psi \in \Pi_1 \ \Longrightarrow
+\ \bigl[\ \psi[\bar a] \ \Longrightarrow\ (M,\in) \models \psi[\bar a]\ \bigr]
 ```
 
 The former is called **upward absolute**, the latter **downward absolute**.

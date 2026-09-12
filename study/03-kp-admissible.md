@@ -235,8 +235,8 @@ $`L_\theta`$ で自動的に成立する。
 ```math
 \theta \text{ が許容順序数}
 \quad\iff\quad
-\omega \lt \theta \ \wedge\ \theta \text{ は極限順序数} \ \wedge\
-L_\theta \text{ で } \Delta_0\text{-集合化が成立}
+\omega \lt \theta \ \wedge\ \theta \text{ は極限順序数} \ \wedge
+\ L_\theta \text{ で } \Delta_0\text{-集合化が成立}
 ```
 
 **実質の条件は $`\Delta_0`$-集合化だけ** である。形式化はこの右辺のほうを定義に採っている（§12）。
@@ -316,7 +316,7 @@ L_\theta \text{ で } \Delta_0\text{-集合化が成立}
 
 ```math
 \mathrm{Form}(e) \ :\iff\ \exists s \in \omega\ (s \text{ は } e \text{ の作り方の記録である})
-\tag{8.2}
+\qquad (8.2)
 ```
 
 と**有界に**書ける。記録の検査も各項のタグと射影を見るだけで、$`s, e, \omega`$ に有界である。

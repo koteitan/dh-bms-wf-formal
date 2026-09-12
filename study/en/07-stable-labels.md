@@ -97,7 +97,7 @@ D_i^{(a)} \prec_k D_j^{(b)} \iff D_i^{(a)} \prec_k D_j^{(b+1)}
 $`D_i^{(q)} \prec_k D_j^{(q+1)}`$ then
 
 ```math
-k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \tag{6.24}
+k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \qquad (6.24)
 ```
 
 ## 1. Stable labels (Definition 18.1)
@@ -145,7 +145,7 @@ Let a nonempty array $`A`$ with a fixed number of rows $`r`$ have a stable label
 $`N \in \mathbb{N}`$, if $`A[N]`$ is nonempty then it has a stable label $`g`$ with
 
 ```math
-\mathrm{ht}(g) \lt \mathrm{ht}(f) . \tag{19.1}
+\mathrm{ht}(g) \lt \mathrm{ht}(f) . \qquad (19.1)
 ```
 
 That is, one expansion in the sense of Definition 5.1 strictly lowers the height of a stable
@@ -172,13 +172,13 @@ position to be
 From $`p \lt p+1 \lt \cdots \lt p+s-1 \lt c`$ and condition 2,
 
 ```math
-\alpha = y_0 \lt y_1 \lt \cdots \lt y_{s-1} \lt \beta . \tag{19.2}
+\alpha = y_0 \lt y_1 \lt \cdots \lt y_{s-1} \lt \beta . \qquad (19.2)
 ```
 
 Also $`p \prec^A_{m_0} c`$, so condition 3 gives
 
 ```math
-\alpha \lhd_{m_0} \beta . \tag{19.3}
+\alpha \lhd_{m_0} \beta . \qquad (19.3)
 ```
 
 This is what the hypothesis of Theorem 17.1 amounts to.
@@ -224,13 +224,13 @@ n = m_0, \qquad (\alpha, \beta, X, Y).
 The result is admissible ordinals $`y'_0, \dots, y'_{s-1}`$ satisfying
 
 ```math
-y'_0 \lt \cdots \lt y'_{s-1} \lt \alpha \tag{19.4}
+y'_0 \lt \cdots \lt y'_{s-1} \lt \alpha \qquad (19.4)
 ```
 
 and
 
 ```math
-\max(X \cup \{\omega\}) \lt y'_0 \tag{19.5}
+\max(X \cup \{\omega\}) \lt y'_0 \qquad (19.5)
 ```
 
 and moreover (17.2)–(17.4). Define the function $`f_{q+1}`$ on $`A_{q+1}`$ as follows.
@@ -301,19 +301,19 @@ relation holds.
 **(f).** Let $`D_i^{(q)} \prec_k D_j^{(q+1)}`$. Corollary 6.12 gives
 
 ```math
-k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \tag{19.10}
+k \lt m_0, \qquad D_i^{(0)} \prec^A_k C, \qquad P \preceq^A_k D_j^{(0)} . \qquad (19.10)
 ```
 
 The first ancestor relation together with the stability of the original $`f`$ gives
 
 ```math
-y_i \lhd_k \beta . \tag{19.11}
+y_i \lhd_k \beta . \qquad (19.11)
 ```
 
 Since $`k \lt m_0 = n`$, applying (17.4) of Theorem 17.1 to (19.11) gives
 
 ```math
-y'_i \lhd_k \alpha . \tag{19.12}
+y'_i \lhd_k \alpha . \qquad (19.12)
 ```
 
 - if $`j = 0`$, the new target's label is $`y_0 = \alpha`$, and (19.12) is exactly the required

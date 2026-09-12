@@ -294,7 +294,7 @@ L_\Lambda \prec L_\Theta
 （交代数の制限なしの初等部分）となるものを作る。制限が無いので、全ての $`k`$ について
 
 ```math
-\Lambda \lhd_k \Theta \tag{16.2}
+\Lambda \lhd_k \Theta \qquad (16.2)
 ```
 
 が成り立つ。これが安定ラベルの出発点になる（補題 20.1）。

@@ -317,7 +317,7 @@ L_\Lambda \prec L_\Theta
 (elementarity with no restriction on the alternation number). Since there is no restriction,
 
 ```math
-\Lambda \lhd_k \Theta \tag{16.2}
+\Lambda \lhd_k \Theta \qquad (16.2)
 ```
 
 holds for every $`k`$. This is the starting point of the stable labels (Lemma 20.1).

@@ -232,7 +232,7 @@ $`\delta`$ を符号化し、$`a`$ が適切な割り当てなら
 ```math
 W \models \mathrm{Tr}^+_{\Delta_0}(e, a)
 \ \iff\ W \models \mathrm{Tr}^-_{\Delta_0}(e, a)
-\ \iff\ W \models \delta[a] . \tag{13.2}
+\ \iff\ W \models \delta[a] . \qquad (13.2)
 ```
 
 同じ同値は外部宇宙 $`V`$ でも成立する。
@@ -350,7 +350,7 @@ $`\hat\Sigma`$ が現れるので、2 つは同時に定義される。
 
 ```math
 \mathrm{Tr}_{\hat\Sigma_q} \in \hat\Sigma_q, \qquad
-\mathrm{Tr}_{\hat\Pi_q} \in \hat\Pi_q . \tag{13.5}
+\mathrm{Tr}_{\hat\Pi_q} \in \hat\Pi_q . \qquad (13.5)
 ```
 
 **証明の筋.** $`q = 1`$ では、$`\mathrm{BlkUpd}`$ は $`\Delta_0`$、$`\mathrm{Tr}^+_{\Delta_0}`$ は
@@ -409,10 +409,10 @@ $`\hat\Pi_q`$ 表示とする。
 
 ```math
 \bigwedge_{1 \le j \le q}
-\forall e \in \omega\ \forall a \in M\
-\bigl(\mathrm{Form}_{\hat\Sigma_j}(e) \wedge \mathrm{Asn}_M(e,a)
+\forall e \in \omega\ \forall a \in M
+\ \bigl(\mathrm{Form}_{\hat\Sigma_j}(e) \wedge \mathrm{Asn}_M(e,a)
 \wedge \mathrm{Tr}_{\hat\Sigma_j}(e,a) \ \to\ \mathrm{Tr}^M_{\hat\Sigma_j}(e,a)\bigr)
-\tag{14.1}
+\qquad (14.1)
 ```
 
 **読み方.** 「$`M`$ のパラメータで書いた $`\hat\Sigma_j`$ 式が宇宙で真なら、$`M`$ の中でも真」を
@@ -436,14 +436,14 @@ padding で各項を $`\hat\Pi_q`$ へ上げ、有限連言を 1 つにまとめ
 $`\xi \lt \theta`$ がともに許容順序数なら
 
 ```math
-L_\theta \models \mathrm{TV}_q(L_\xi) \quad\iff\quad L_\xi \prec^*_q L_\theta . \tag{14.2}
+L_\theta \models \mathrm{TV}_q(L_\xi) \quad\iff\quad L_\xi \prec^*_q L_\theta . \qquad (14.2)
 ```
 
 **証明の筋.** まず定理 13.6 と相対化の定義から、$`L_\theta`$ 内の (14.1) は次を意味する。
 $`e`$ が $`\hat\Sigma_j`$ 式、$`a`$ が $`L_\xi`$-値の割り当てであるとき
 
 ```math
-L_\theta \models \varphi_e[a] \ \Longrightarrow\ L_\xi \models \varphi_e[a] . \tag{14.3}
+L_\theta \models \varphi_e[a] \ \Longrightarrow\ L_\xi \models \varphi_e[a] . \qquad (14.3)
 ```
 
 $`L_\xi \prec^*_q L_\theta`$ を仮定すれば (14.3) は明らかなので、$`L_\theta \models \mathrm{TV}_q(L_\xi)`$
@@ -477,7 +477,7 @@ $`\prec^*_q`$ は外側から見た関係だった（交代ブロックのノー
 
 ```math
 \mathrm{St}_k(\xi) \ :\iff\ \forall M\, \forall c\ \bigl(\mathrm{LCode}(\xi,M,c) \to \mathrm{TV}_{k+2}(M)\bigr)
-\tag{15.2}
+\qquad (15.2)
 ```
 
 補題 9.2 により $`\mathrm{LCode}`$ の $`M`$ は $`L_\xi`$ しかないので、$`\mathrm{St}_k(\xi)`$ は
