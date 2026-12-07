@@ -27,7 +27,7 @@ theorem isSeqA_stage {θ : Ordinal.{u}} (hθ : IsAdmissible θ) {a : ZFSet.{u}}
   refine ⟨max ζ 1, ?_, ?_, ?_, ?_⟩
   · exact lt_of_lt_of_le (zero_lt_one' Ordinal.{u}) (le_max_right ζ 1)
   · refine max_lt hζ ?_
-    calc (1 : Ordinal.{u}) ≤ Ordinal.omega0 := Ordinal.one_le_iff_ne_zero.mpr (by simp)
+    calc (1 : Ordinal.{u}) ≤ Ordinal.omega0 := Order.one_le_iff_ne_zero.mpr (by simp)
       _ < θ := hθ.omega_lt
   · have hT := L_transitive (max ζ 1)
     have haζ' : a ∈ L (max ζ 1) := L_mono (le_max_left _ _) haζ

@@ -424,7 +424,7 @@ theorem not_sat_alls (l : List ℕ) (φ : Fm) :
     simp only [exs_cons, alls_cons, sat_ex, sat_all]
     rw [not_forall]
     apply exists_congr; intro x
-    rw [_root_.not_imp]
+    rw [Classical.not_imp]
     apply and_congr_right; intro _
     exact ih _
 

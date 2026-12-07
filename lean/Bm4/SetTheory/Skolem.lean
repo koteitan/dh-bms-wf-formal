@@ -216,7 +216,7 @@ theorem Lam_lt_omega1 {γ₀ : Ordinal.{u}} (h : γ₀ < omega1.{u}) : Lam γ₀
 theorem Lam_isSuccLimit (γ₀ : Ordinal.{u}) : Order.IsSuccLimit (Lam γ₀) := by
   rw [Order.isSuccLimit_iff]
   constructor
-  · exact fun h => absurd (h ▸ chain_lt_Lam γ₀ 0) (by simp)
+  · exact fun h => h.not_lt (chain_lt_Lam γ₀ 0)
   · intro δ hδ
     -- `hδ : Order.CovBy δ (Lam γ₀)`; derive a contradiction
     have hδlt : δ < Lam γ₀ := hδ.lt

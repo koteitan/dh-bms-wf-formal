@@ -208,7 +208,7 @@ theorem PA_unique {θ β : Ordinal.{u}} {Q : Pred.{u}} {l : List ℕ} {v : ℕ �
       ExsD (· ∈ L θ) l (Q (· ∈ L θ)) (upd3 v ξ.toZFSet (graphBelow F ξ) y) → y = F ξ) :
     ∀ ξ < β, ∀ g b, (∀ z ∈ b, z ∈ L θ) → PA Q l (· ∈ L θ) v ξ.toZFSet g b → g = graphBelow F ξ := by
   intro ξ
-  induction ξ using Ordinal.induction with
+  induction ξ using WellFoundedLT.induction with
   | _ ξ ih =>
   intro hξ g b hb ⟨hfun, hdom, hstep⟩
   -- values of `g` are the values of `F`
@@ -688,7 +688,7 @@ theorem sigma1_recursion_existsUnique_le {θ β : Ordinal.{u}} (hθ : IsAdmissib
   · rintro G ⟨hGL, hGf, hGd, hGrec⟩
     have key : ∀ ξ : Ordinal.{u}, ξ < β → ∀ y, ZFSet.pair ξ.toZFSet y ∈ G → y = F ξ := by
       intro ξ
-      induction ξ using Ordinal.induction with
+      induction ξ using WellFoundedLT.induction with
       | _ ξ ih =>
       intro hξ y hy
       have hGval : ∀ ζ < ξ, ZFSet.pair ζ.toZFSet (F ζ) ∈ G := by
@@ -774,7 +774,7 @@ graph `g` built by the earlier stages (and `∅` when there is none).  Defined b
 recursion on the ordinals. -/
 noncomputable def recFun (P : Ordinal.{u} → ZFSet.{u} → ZFSet.{u} → Prop) :
     Ordinal.{u} → ZFSet.{u} :=
-  (IsWellFounded.wf (r := ((· < ·) : Ordinal.{u} → Ordinal.{u} → Prop))).fix
+  (wellFounded_lt (α := Ordinal.{u})).fix
     (fun ξ ih =>
       if h : ∃ y, P ξ (ZFSet.range (fun ζ : Set.Iio ξ => ZFSet.pair ζ.1.toZFSet (ih ζ.1 ζ.2))) y
       then h.choose else ∅)
@@ -821,7 +821,7 @@ theorem sigma1_recursion_paper {θ β : Ordinal.{u}} (hθ : IsAdmissible θ) (h�
   have aux : ∀ ξ : Ordinal.{u}, ξ ≤ β →
       graphBelow F ξ ∈ L θ ∧ (ξ < β → StepRel θ Q l v ξ (graphBelow F ξ) (F ξ)) := by
     intro ξ
-    induction ξ using Ordinal.induction with
+    induction ξ using WellFoundedLT.induction with
     | _ ξ ih =>
     intro hξβ
     have hlow : ∀ ζ < ξ, StepRel θ Q l v ζ (graphBelow F ζ) (F ζ) := fun ζ hζ =>

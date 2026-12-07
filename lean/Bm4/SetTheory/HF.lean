@@ -30,7 +30,7 @@ theorem natZ_injective : Function.Injective natZ.{u} := by
 
 theorem natZ_mem_ωZ (n : ℕ) : natZ.{u} n ∈ ωZ.{u} := by
   rw [natZ_eq_toZFSet, ωZ, Ordinal.toZFSet_mem_toZFSet_iff]
-  exact Ordinal.nat_lt_omega0 n
+  exact Ordinal.natCast_lt_omega0 n
 
 theorem mem_ωZ_iff {x : ZFSet.{u}} : x ∈ ωZ ↔ ∃ n, x = natZ n := by
   rw [ωZ, Ordinal.mem_toZFSet_iff]
@@ -39,11 +39,11 @@ theorem mem_ωZ_iff {x : ZFSet.{u}} : x ∈ ωZ ↔ ∃ n, x = natZ n := by
     obtain ⟨n, rfl⟩ := Ordinal.lt_omega0.mp ha
     exact ⟨n, (natZ_eq_toZFSet n).symm⟩
   · rintro ⟨n, rfl⟩
-    exact ⟨n, Ordinal.nat_lt_omega0 n, (natZ_eq_toZFSet n).symm⟩
+    exact ⟨n, Ordinal.natCast_lt_omega0 n, (natZ_eq_toZFSet n).symm⟩
 
 theorem natZ_mem_L {θ : Ordinal.{u}} (h : Ordinal.omega0 < θ) (n : ℕ) : natZ n ∈ L θ := by
   rw [natZ_eq_toZFSet, toZFSet_mem_L_iff]
-  exact (Ordinal.nat_lt_omega0 n).trans h
+  exact (Ordinal.natCast_lt_omega0 n).trans h
 
 theorem ωZ_mem_L {θ : Ordinal.{u}} (h : Ordinal.omega0 < θ) : ωZ ∈ L θ :=
   (toZFSet_mem_L_iff θ _).mpr h

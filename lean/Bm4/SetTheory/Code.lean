@@ -54,7 +54,7 @@ theorem Fm.code_injective : Function.Injective Fm.code.{u} := by
 
 theorem natZ_mem_Lω (n : ℕ) : natZ.{u} n ∈ L Ordinal.omega0 := by
   rw [natZ_eq_toZFSet, toZFSet_mem_L_iff]
-  exact Ordinal.nat_lt_omega0 n
+  exact Ordinal.natCast_lt_omega0 n
 
 theorem kpair_mem_Lω {a b : ZFSet.{u}} (ha : a ∈ L Ordinal.omega0) (hb : b ∈ L Ordinal.omega0) :
     ZFSet.pair a b ∈ L Ordinal.omega0 :=

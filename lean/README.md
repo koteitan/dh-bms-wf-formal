@@ -3,7 +3,7 @@
 # BM4 停止性証明の Lean 4 形式化
 
 DH 氏の論文「Bashicu Matrix System ver. 4 の停止性と展開関係の整礎性」の形式化。
-Lean 4 v4.30.0、Mathlib v4.30.0。
+Lean 4 v4.36.0、Mathlib v4.36.0。
 
 ## 状態
 

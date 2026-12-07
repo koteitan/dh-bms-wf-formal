@@ -344,11 +344,11 @@ theorem graphBelow_LFn_mem_L {θ : Ordinal.{u}} (hθ : IsAdmissible θ) :
     refine ⟨LFn_mem_L hθ hζ, ?_⟩
     obtain ⟨U₁, hU₁, U₂, hU₂, T₂, hT₂, hs⟩ := lStep_holds hθ hζ
     refine ⟨U₁, hU₁, U₂, hU₂, T₂, hT₂, ?_⟩
-    simpa [upd3, stepVal, Function.update_apply] using hs
+    simpa [upd3, stepVal, Function.update_apply, ExsD] using hs
   · intro ζ hζ _ y _ hy
     obtain ⟨a, -, b, -, c, -, hs⟩ := hy
     refine lStep_unique hθ hζ (U₁ := a) (U₂ := b) (T₂ := c) ?_
-    simpa [upd3, stepVal, Function.update_apply] using hs
+    simpa [upd3, stepVal, Function.update_apply, ExsD] using hs
 
 /-! ### Δ₀ separations that carry the parts of the code into `L θ` -/
 

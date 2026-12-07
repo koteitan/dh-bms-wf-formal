@@ -95,7 +95,7 @@ theorem L_subset_L_succ (o : Ordinal.{u}) : L o ⊆ L (o + 1) := by
 theorem L_mono {o₁ o₂ : Ordinal.{u}} (h : o₁ ≤ o₂) : L o₁ ⊆ L o₂ := by
   induction o₂ using Ordinal.limitRecOn with
   | zero =>
-    have : o₁ = 0 := Ordinal.le_zero.mp h
+    have : o₁ = 0 := nonpos_iff_eq_zero.mp h
     subst this; exact fun _ hx => hx
   | add_one o ih =>
     rcases le_or_gt o₁ o with h' | h'

@@ -102,8 +102,8 @@ row reflection, and stable labels — seven notes in all.
 
 | | |
 |---|---|
-| Lean | v4.30.0 |
-| Mathlib | tag v4.30.0 |
+| Lean | v4.36.0 |
+| Mathlib | tag v4.36.0 |
 | Build tool | Lake |
 
 Pinned in `lean/lean-toolchain` and `lean/lakefile.toml`. There is no dependency other than

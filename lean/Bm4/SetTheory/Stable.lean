@@ -18,7 +18,7 @@ namespace AdmOrd
 noncomputable instance : LinearOrder AdmOrd.{u} := Subtype.instLinearOrder _
 
 instance : WellFoundedLT AdmOrd.{u} :=
-  ⟨(Subtype.strictMono_coe (fun α : Ordinal.{u} => IsAdmissible α)).wellFoundedLT.wf⟩
+  (Subtype.strictMono_coe (fun α : Ordinal.{u} => IsAdmissible α)).wellFoundedLT
 
 theorem lt_def {α β : AdmOrd.{u}} : α < β ↔ α.1 < β.1 := Iff.rfl
 

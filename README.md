@@ -95,8 +95,8 @@ theorem BM4.ST.R_wf_unconditional (r : ℕ) : WellFounded (BM4.R r)
 
 | | |
 |---|---|
-| Lean | v4.30.0 |
-| Mathlib | v4.30.0 タグ |
+| Lean | v4.36.0 |
+| Mathlib | v4.36.0 タグ |
 | ビルドツール | Lake |
 
 `lean/lean-toolchain` と `lean/lakefile.toml` に固定してある。Mathlib 以外の依存は無い。

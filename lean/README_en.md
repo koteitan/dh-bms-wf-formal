@@ -3,7 +3,7 @@
 # Lean 4 formalization of the BM4 termination proof
 
 Formalization of the paper "Bashicu Matrix System ver. 4 の停止性と展開関係の整礎性" (DH).
-Lean 4 v4.30.0, Mathlib (May 2026).
+Lean 4 v4.36.0, Mathlib v4.36.0.
 
 ## Status
 

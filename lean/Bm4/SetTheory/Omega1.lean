@@ -128,13 +128,14 @@ theorem isAdmissible_omega1 : IsAdmissible ((Cardinal.aleph 1).ord : Ordinal.{u}
     let f : ι → Ordinal.{u} := fun k => o (e.symm k)
     have hι : Cardinal.mk ι < Cardinal.aleph 1 :=
       Cardinal.lt_aleph_one_iff.mpr (Cardinal.mk_le_aleph0_iff.mpr inferInstance)
-    have hsup : Ordinal.lsub f < θ :=
-      Cardinal.lsub_lt_ord_of_isRegular Cardinal.isRegular_aleph_one hι (fun k => ho _)
-    refine ⟨L (Ordinal.lsub f), L_mem_L hsup, ?_⟩
+    have hsup : (⨆ k, f k + 1) < θ :=
+      Ordinal.iSup_add_one_lt_of_lt_cof (by rwa [hθ, Cardinal.isRegular_aleph_one.cof_ord])
+        (fun k => ho _)
+    refine ⟨L (⨆ k, f k + 1), L_mem_L hsup, ?_⟩
     intro x hx
     refine ⟨y ⟨x, hx⟩, ?_, hyP ⟨x, hx⟩⟩
-    have hlt : o ⟨x, hx⟩ < Ordinal.lsub f := by
-      have := Ordinal.lt_lsub f (e ⟨x, hx⟩)
+    have hlt : o ⟨x, hx⟩ < ⨆ k, f k + 1 := by
+      have := Ordinal.lt_iSup_add_one f (e ⟨x, hx⟩)
       simpa [f] using this
     exact L_mono hlt.le (hyo ⟨x, hx⟩)
 

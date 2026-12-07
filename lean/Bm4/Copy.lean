@@ -124,6 +124,7 @@ theorem col_pos {q j : ℕ} (hj : j < b.s) (k : ℕ) :
   have hmod : (j + b.s * q) % b.s = j := by
     rw [Nat.add_mul_mod_self_left, Nat.mod_eq_of_lt hj]
   simp only [tA, tildeCol, hnot, if_false, h1, hdiv, hmod, Asc, Δ]
+  congr 1
 
 theorem col_pos_asc {q j k : ℕ} (hj : j < b.s) (h : b.Asc k j) :
     b.tA.col (b.pos q j) k = A.col (b.p + j) k + q * b.Δ k := by
