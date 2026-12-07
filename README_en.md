@@ -57,6 +57,8 @@ statements and lines of argument takes priority over shorter proofs or weaker hy
 │   ├── lakefile.toml
 │   ├── lean-toolchain
 │   ├── Bm4.lean               root module
+│   ├── Challenge.lean         challenge for lake comparator (copied definitions, main statements)
+│   ├── comparator.json        lake comparator configuration
 │   ├── Bm4/
 │   │   ├── Defs.lean          Def. 1.1, 2.1, 5.1 (arrays, parents, ancestors, expansion)
 │   │   ├── Basic.lean         Lemmas 2.2, 3.1, 4.1
@@ -137,6 +139,33 @@ echo 'import Bm4
 lake env lean Check.lean
 rm Check.lean
 ```
+
+To match the statements and definitions against a challenge file (`lake comparator`, Lean 4.35
+or newer, needs bubblewrap):
+
+```sh
+cd lean
+lake comparator
+```
+
+`lean/Challenge.lean` is a verbatim copy of the definitions in `Bm4/Defs.lean`, followed by the four
+main statements without proofs. Following `lean/comparator.json`, `lake comparator` checks that
+
+- the four main theorems of `Bm4` (`terminates_unconditional`, `R_wf_unconditional`,
+  `terminates_all_unconditional`, `R'_wf_unconditional`) have exactly the statements in
+  `Challenge.lean`;
+- every constant in those statements (`BM4.expand`, `BM4.Reachable`, `BM4.seq`, `BM4.R`, …) has
+  the same definition, followed down to the Mathlib constants;
+- the proofs use no axiom besides propext, Quot.sound and Classical.choice;
+- Lean's kernel accepts the proofs.
+
+A reader who trusts the kernel therefore only has to read `Challenge.lean`. Run on 2026-12-08 with
+Lean v4.36.0: accepted. Replacing `<` by `≤` in `parentRel` of `Challenge.lean` makes it reject
+with a mismatch at `BM4.parentRel`.
+
+The sandbox can read only the project directory and the toolchain, so the packages under
+`.lake/packages` must be real directories inside the project (as `lake exe cache get` leaves
+them), not symlinks to elsewhere.
 
 To compare Definition 5.1 against an external implementation (58 cases):
 

@@ -32,6 +32,8 @@ Part III（`Bm4/SetTheory/`）がその実体を構成する。従って上の 2
 | `Bm4/Label.lean` | 定義 18.1, 命題 19.1 | `LabelSystem` 界面、安定ラベル `Stable`、高さの降下 `descent` |
 | `Bm4/Main.lean` | 補題 20.1, 定理 21.1, 定理 1.2, 命題 22.1 | `stable_E`、`terminates`、`R_wf` |
 | `Bm4/Compute.lean` | 定義 5.1 | 外部実装との突き合わせ用の計算可能版 `expandC`（`test/compare.sh`） |
+| `Challenge.lean` | 定義 1.1, 2.1, 5.1, 定理 1.2, 命題 22.1 | `lake comparator` の課題。`Bm4/Defs.lean` の写しと主定理 4 つの主張（証明なし） |
+| `comparator.json` | — | `lake comparator` の設定（課題 `Challenge`、解 `Bm4`、主定理 4 つ、許す公理 3 つ） |
 
 ### コピー補題（`Bm4/CopyPaper/`）
 
@@ -147,3 +149,27 @@ echo 'import Bm4
 lake env lean Check.lean
 rm Check.lean
 ```
+
+主張と定義の照合（Lean 4.35 以降の `lake comparator`。bubblewrap が必要）:
+
+```sh
+lake comparator
+```
+
+`Challenge.lean` は、`Bm4/Defs.lean` の定義をそのまま写し、主定理 4 つの主張を証明なしで
+置いたもの。`lake comparator` は `comparator.json` に従って次を確かめる。
+
+- `Bm4` の主定理 4 つ（`terminates_unconditional`、`R_wf_unconditional`、
+  `terminates_all_unconditional`、`R'_wf_unconditional`）の主張が `Challenge.lean` のものと一致する
+- 主張に現れる定数（`BM4.expand`、`BM4.Reachable`、`BM4.seq`、`BM4.R` など）の定義が、
+  Mathlib の定数までたどって一致する
+- 証明が propext・Quot.sound・Classical.choice 以外の公理を使わない
+- Lean のカーネルが証明を受理する
+
+カーネルを信頼する読者が読む必要があるのは `Challenge.lean` だけになる。2026-12-08 に Lean v4.36.0 で
+実行し、受理された。`Challenge.lean` の `parentRel` の `<` を `≤` に替えると
+`BM4.parentRel` の不一致として拒否されることも確かめた。
+
+隔離環境は project のディレクトリと toolchain しか読ませないので、`.lake/packages` の中身は
+project の中に実体として置く（`lake exe cache get` で取得した状態のまま）。project の外への
+symlink にしていると動かない。

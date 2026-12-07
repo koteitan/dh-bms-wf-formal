@@ -52,6 +52,8 @@ theorem BM4.ST.R_wf_unconditional (r : ℕ) : WellFounded (BM4.R r)
 │   ├── lakefile.toml
 │   ├── lean-toolchain
 │   ├── Bm4.lean               ルートモジュール
+│   ├── Challenge.lean         lake comparator の課題（定義の写しと主定理の主張）
+│   ├── comparator.json        lake comparator の設定
 │   ├── Bm4/
 │   │   ├── Defs.lean          定義 1.1, 2.1, 5.1（配列・親・祖先・展開）
 │   │   ├── Basic.lean         補題 2.2, 3.1, 4.1
@@ -128,6 +130,31 @@ echo 'import Bm4
 lake env lean Check.lean
 rm Check.lean
 ```
+
+主張と定義の照合（Lean 4.35 以降の `lake comparator`。bubblewrap が必要）:
+
+```sh
+cd lean
+lake comparator
+```
+
+`lean/Challenge.lean` は、`Bm4/Defs.lean` の定義をそのまま写し、主定理 4 つの主張を証明なしで
+置いたもの。`lake comparator` は `lean/comparator.json` に従って次を確かめる。
+
+- `Bm4` の主定理 4 つ（`terminates_unconditional`、`R_wf_unconditional`、
+  `terminates_all_unconditional`、`R'_wf_unconditional`）の主張が `Challenge.lean` のものと一致する
+- 主張に現れる定数（`BM4.expand`、`BM4.Reachable`、`BM4.seq`、`BM4.R` など）の定義が、
+  Mathlib の定数までたどって一致する
+- 証明が propext・Quot.sound・Classical.choice 以外の公理を使わない
+- Lean のカーネルが証明を受理する
+
+カーネルを信頼する読者が読む必要があるのは `Challenge.lean` だけになる。2026-12-08 に Lean v4.36.0 で
+実行し、受理された。`Challenge.lean` の `parentRel` の `<` を `≤` に替えると
+`BM4.parentRel` の不一致として拒否されることも確かめた。
+
+隔離環境は project のディレクトリと toolchain しか読ませないので、`.lake/packages` の中身は
+project の中に実体として置く（`lake exe cache get` で取得した状態のまま）。project の外への
+symlink にしていると動かない。
 
 定義 5.1 と外部実装の突き合わせ（58 例）:
 

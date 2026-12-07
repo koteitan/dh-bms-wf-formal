@@ -8,3 +8,7 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "Bm4"
+
+# The statement file for `lake comparator` (comparator.json). Not a default target.
+[[lean_lib]]
+name = "Challenge"

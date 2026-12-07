@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bm4",
+  "theorem_names": [
+    "BM4.ST.terminates_unconditional",
+    "BM4.ST.R_wf_unconditional",
+    "BM4.ST.terminates_all_unconditional",
+    "BM4.ST.R'_wf_unconditional"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

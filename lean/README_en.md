@@ -32,6 +32,8 @@ Part III constructs an instance of it (`Bm4/SetTheory/`), so the theorems above 
 | `Bm4/Label.lean` | Def. 18.1, Prop. 19.1 | `LabelSystem` interface, stable labels `Stable`, height descent `descent` |
 | `Bm4/Main.lean` | Lemma 20.1, Thm 21.1, Thm 1.2, Prop. 22.1 | `stable_E`, `terminates`, `R_wf` |
 | `Bm4/Compute.lean` | Def. 5.1 | computable `expandC` for testing against an external implementation (`test/compare.sh`) |
+| `Challenge.lean` | Defs. 1.1, 2.1, 5.1, Thm. 1.2, Prop. 22.1 | the challenge for `lake comparator`: a copy of `Bm4/Defs.lean` and the four main statements, without proofs |
+| `comparator.json` | — | the `lake comparator` configuration (challenge `Challenge`, solution `Bm4`, the four main theorems, the three permitted axioms) |
 
 ### The copy lemma (`Bm4/CopyPaper/`)
 
@@ -156,3 +158,29 @@ echo 'import Bm4
 lake env lean Check.lean
 rm Check.lean
 ```
+
+To match the statements and definitions against a challenge file (`lake comparator`, Lean 4.35
+or newer, needs bubblewrap):
+
+```sh
+lake comparator
+```
+
+`Challenge.lean` is a verbatim copy of the definitions in `Bm4/Defs.lean`, followed by the four
+main statements without proofs. Following `comparator.json`, `lake comparator` checks that
+
+- the four main theorems of `Bm4` (`terminates_unconditional`, `R_wf_unconditional`,
+  `terminates_all_unconditional`, `R'_wf_unconditional`) have exactly the statements in
+  `Challenge.lean`;
+- every constant in those statements (`BM4.expand`, `BM4.Reachable`, `BM4.seq`, `BM4.R`, …) has
+  the same definition, followed down to the Mathlib constants;
+- the proofs use no axiom besides propext, Quot.sound and Classical.choice;
+- Lean's kernel accepts the proofs.
+
+A reader who trusts the kernel therefore only has to read `Challenge.lean`. Run on 2026-12-08 with
+Lean v4.36.0: accepted. Replacing `<` by `≤` in `parentRel` of `Challenge.lean` makes it reject
+with a mismatch at `BM4.parentRel`.
+
+The sandbox can read only the project directory and the toolchain, so the packages under
+`.lake/packages` must be real directories inside the project (as `lake exe cache get` leaves
+them), not symlinks to elsewhere.
