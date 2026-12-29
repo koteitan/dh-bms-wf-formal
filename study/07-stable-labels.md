@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/07-stable-labels.md) | [Japanese](07-stable-labels.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) [6](06-finite-reflection.md) 7 ) ( [English](en/07-stable-labels.md) | [Japanese](07-stable-labels.md) )
 
-# 安定ラベルと高さ下降（第 IV 部）
+# ７章: 安定ラベルと高さ下降（第 IV 部）
 
 前提
 

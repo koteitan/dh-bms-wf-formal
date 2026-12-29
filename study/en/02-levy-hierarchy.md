@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](02-levy-hierarchy.md) | [Japanese](../02-levy-hierarchy.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) 2 [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](02-levy-hierarchy.md) | [Japanese](../02-levy-hierarchy.md) )
 
-# The Lévy hierarchy and absoluteness
+# Chapter 2: The Lévy hierarchy and absoluteness
 
 Prerequisite: [The constructible hierarchy L](01-constructible-hierarchy.md) (formulas, the
 structure $`(X,\in)`$, satisfaction $`\models`$, transitive sets)

@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](01-constructible-hierarchy.md) | [Japanese](../01-constructible-hierarchy.md)
+[← parent](README.md) ( 1 [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](01-constructible-hierarchy.md) | [Japanese](../01-constructible-hierarchy.md) )
 
-# The constructible hierarchy L
+# Chapter 1: The constructible hierarchy L
 
 ## 1. Formulas of the language {∈}
 

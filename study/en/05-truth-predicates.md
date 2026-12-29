@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](05-truth-predicates.md) | [Japanese](../05-truth-predicates.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) [4](04-alternating-blocks.md) 5 [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](05-truth-predicates.md) | [Japanese](../05-truth-predicates.md) )
 
-# Partial truth predicates and finite-level Tarski–Vaught
+# Chapter 5: Partial truth predicates and finite-level Tarski–Vaught
 
 Prerequisites
 

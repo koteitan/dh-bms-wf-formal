@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/01-constructible-hierarchy.md) | [Japanese](01-constructible-hierarchy.md)
+[← parent](README.md) ( 1 [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](en/01-constructible-hierarchy.md) | [Japanese](01-constructible-hierarchy.md) )
 
-# 構成可能階層 L
+# １章: 構成可能階層 L
 
 ## 1. 言語 {∈} の論理式
 

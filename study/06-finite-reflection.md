@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/06-finite-reflection.md) | [Japanese](06-finite-reflection.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) 6 [7](07-stable-labels.md) ) ( [English](en/06-finite-reflection.md) | [Japanese](06-finite-reflection.md) )
 
-# 有限行反映（定理 17.1）
+# ６章: 有限行反映（定理 17.1）
 
 前提
 

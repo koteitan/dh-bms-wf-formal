@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/02-levy-hierarchy.md) | [Japanese](02-levy-hierarchy.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) 2 [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](en/02-levy-hierarchy.md) | [Japanese](02-levy-hierarchy.md) )
 
-# レヴィ階層と絶対性
+# ２章: レヴィ階層と絶対性
 
 前提: [構成可能階層 L](01-constructible-hierarchy.md)（論理式、構造 $`(X,\in)`$、充足 $`\models`$、推移的集合）
 

@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/04-alternating-blocks.md) | [Japanese](04-alternating-blocks.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) 4 [5](05-truth-predicates.md) [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](en/04-alternating-blocks.md) | [Japanese](04-alternating-blocks.md) )
 
-# 厳密交代ブロック階層と安定関係
+# ４章: 厳密交代ブロック階層と安定関係
 
 前提
 

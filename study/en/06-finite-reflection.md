@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](06-finite-reflection.md) | [Japanese](../06-finite-reflection.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) [2](02-levy-hierarchy.md) [3](03-kp-admissible.md) [4](04-alternating-blocks.md) [5](05-truth-predicates.md) 6 [7](07-stable-labels.md) ) ( [English](06-finite-reflection.md) | [Japanese](../06-finite-reflection.md) )
 
-# Finite Row Reflection (Theorem 17.1)
+# Chapter 6: Finite Row Reflection (Theorem 17.1)
 
 Prerequisites
 

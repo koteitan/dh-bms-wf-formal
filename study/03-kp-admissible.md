@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/03-kp-admissible.md) | [Japanese](03-kp-admissible.md)
+[← parent](README.md) ( [1](01-constructible-hierarchy.md) [2](02-levy-hierarchy.md) 3 [4](04-alternating-blocks.md) [5](05-truth-predicates.md) [6](06-finite-reflection.md) [7](07-stable-labels.md) ) ( [English](en/03-kp-admissible.md) | [Japanese](03-kp-admissible.md) )
 
-# KP と許容順序数
+# ３章: KP と許容順序数
 
 前提
 
